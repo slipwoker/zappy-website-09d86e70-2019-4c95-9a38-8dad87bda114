@@ -2,13 +2,13 @@
 
 R.B.S is a boutique digital agency specializing in creating impressive and conversion-driven online presences for small and medium-sized businesses. The agency combines advanced technical development, UX/UI design, and creative strategy, positioning itself as a true business partner rather than just a vendor. Core brand values include precision, speed of execution, and personalized service. The overall vibe is professional, tech-forward, and results-oriented — conveying authority, innovation, and trustworthiness.
 
-Source: https://r-b-s-09d86e70.zappy5.app
+Source: https://example.com
 
 ---
 
 ## מיתוג חכם ואתרים שמוכרים — R.B.S - פתרונות דיגיטליים ומיתוג לעסקים
 
-URL: https://r-b-s-09d86e70.zappy5.app
+URL: https://example.com
 Description: סוכנות דיגיטל בוטיק שבונה נוכחות מקוונת חזקה לעסקים קטנים ובינוניים. עיצוב לוגו ומיתוג עסקי, בניית אתרים ודפי נחיתה שממירים — הכל תחת קורת גג אחת. קבל הצעה עכשיו.
 
 מיתוג חכם ואתרים שמוכרים — R.B.S - פתרונות דיגיטליים ומיתוג לעסקים
@@ -608,7 +608,7 @@ Description: סוכנות דיגיטל בוטיק שבונה נוכחות מקו
 
 ## השירותים שיקפיצו את העסק שלך קדימה — R.B.S - פתרונות דיגיטליים ומיתוג לעסקים
 
-URL: https://r-b-s-09d86e70.zappy5.app/services
+URL: https://example.com/services
 Description: מעיצוב לוגו ומיתוג לעסקים ועד הקמת אתר תדמית לעסק קטן ודף נחיתה ממוקד המרות — כל שירותי הדיגיטל שאתה צריך כדי לגדול. גלה את החבילה המושלמת עבורך.
 
 השירותים שיקפיצו את העסק שלך קדימה — R.B.S - פתרונות דיגיטליים ומיתוג לעסקים
@@ -1200,7 +1200,7 @@ Convert
 
 ## תוצאות אמיתיות של לקוחות אמיתיים — R.B.S - פתרונות דיגיטליים ומיתוג לעסקים
 
-URL: https://r-b-s-09d86e70.zappy5.app/portfolio
+URL: https://example.com/portfolio
 Description: צפה בפרויקטים שביצענו: אתרי תדמית, עיצוב לוגו ומיתוג עסקי ודפי נחיתה שהגדילו המרות. כל פרויקט מספר סיפור של עסק שצמח — הסיפור הבא יכול להיות שלך.
 
 תוצאות אמיתיות של לקוחות אמיתיים — R.B.S - פתרונות דיגיטליים ומיתוג לעסקים
@@ -1860,7 +1860,7 @@ www.beautyClinic.co.il
 
 ## למה R.B.S ולא כל אחד אחר? — R.B.S - פתרונות דיגיטליים ומיתוג לעסקים
 
-URL: https://r-b-s-09d86e70.zappy5.app/why-us
+URL: https://example.com/why-us
 Description: לא עוד ספק — שותף עסקי אמיתי. אנחנו משלבים פיתוח טכנולוגי מתקדם, עיצוב UX/UI ואסטרטגיה יצירתית כדי לבנות לך נוכחות דיגיטלית שמייצרת תוצאות מדידות. גלה את ההבדל.
 
 למה R.B.S ולא כל אחד אחר? — R.B.S - פתרונות דיגיטליים ומיתוג לעסקים
@@ -2460,7 +2460,7 @@ VS
 
 ## מוכן להתחיל? בוא נדבר — R.B.S - פתרונות דיגיטליים ומיתוג לעסקים
 
-URL: https://r-b-s-09d86e70.zappy5.app/contact
+URL: https://example.com/contact
 Description: צור קשר עכשיו וקבל ייעוץ ראשוני ללא עלות. בין אם אתה צריך הקמת אתרי תדמית, עיצוב לוגו או דף נחיתה ממוקד המרות — אנחנו כאן להפוך את החזון שלך למציאות דיגיטלית.
 
 מוכן להתחיל? בוא נדבר — R.B.S - פתרונות דיגיטליים ומיתוג לעסקים
@@ -2918,7 +2918,7 @@ Description: צור קשר עכשיו וקבל ייעוץ ראשוני ללא ע
 
 ## מדיניות פרטיות
 
-URL: https://r-b-s-09d86e70.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -3162,7 +3162,7 @@ R.B.S - פתרונות דיגיטליים ומיתוג לעסקים ("החברה
 
 ## הצהרת נגישות
 
-URL: https://r-b-s-09d86e70.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -3415,7 +3415,7 @@ R.B.S - פתרונות דיגיטליים ומיתוג לעסקים מחויבת
 
 ## תנאי שימוש
 
-URL: https://r-b-s-09d86e70.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש

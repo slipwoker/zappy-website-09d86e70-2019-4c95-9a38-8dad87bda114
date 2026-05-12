@@ -7,37 +7,37 @@
 ## Pages
 
 ### בית
-https://r-b-s-09d86e70.zappy5.app
+https://example.com
 סוכנות דיגיטל בוטיק שבונה נוכחות מקוונת חזקה לעסקים קטנים ובינוניים. עיצוב לוגו ומיתוג עסקי, בניית אתרים ודפי נחיתה שממירים — הכל תחת קורת גג אחת. קבל הצעה עכשיו.
 
 ### שירותים
-https://r-b-s-09d86e70.zappy5.app/services
+https://example.com/services
 מעיצוב לוגו ומיתוג לעסקים ועד הקמת אתר תדמית לעסק קטן ודף נחיתה ממוקד המרות — כל שירותי הדיגיטל שאתה צריך כדי לגדול. גלה את החבילה המושלמת עבורך.
 
 ### תיק עבודות
-https://r-b-s-09d86e70.zappy5.app/portfolio
+https://example.com/portfolio
 צפה בפרויקטים שביצענו: אתרי תדמית, עיצוב לוגו ומיתוג עסקי ודפי נחיתה שהגדילו המרות. כל פרויקט מספר סיפור של עסק שצמח — הסיפור הבא יכול להיות שלך.
 
 ### למה אנחנו
-https://r-b-s-09d86e70.zappy5.app/why-us
+https://example.com/why-us
 לא עוד ספק — שותף עסקי אמיתי. אנחנו משלבים פיתוח טכנולוגי מתקדם, עיצוב UX/UI ואסטרטגיה יצירתית כדי לבנות לך נוכחות דיגיטלית שמייצרת תוצאות מדידות. גלה את ההבדל.
 
 ### צור קשר
-https://r-b-s-09d86e70.zappy5.app/contact
+https://example.com/contact
 צור קשר עכשיו וקבל ייעוץ ראשוני ללא עלות. בין אם אתה צריך הקמת אתרי תדמית, עיצוב לוגו או דף נחיתה ממוקד המרות — אנחנו כאן להפוך את החזון שלך למציאות דיגיטלית.
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://r-b-s-09d86e70.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://r-b-s-09d86e70.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://r-b-s-09d86e70.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -47,8 +47,8 @@ Information about WCAG compliance and accessibility features.
 - (No contact details configured yet.)
 
 ### Contact form
-- URL: https://r-b-s-09d86e70.zappy5.app/contact
-- Endpoint: https://r-b-s-09d86e70.zappy5.app/api/email/contact-form
+- URL: https://example.com/contact
+- Endpoint: https://example.com/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -78,6 +78,6 @@ R.B.S is a boutique digital agency specializing in creating impressive and conve
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://r-b-s-09d86e70.zappy5.app/sitemap.xml
-- Robots: https://r-b-s-09d86e70.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://r-b-s-09d86e70.zappy5.app/llms-full.txt
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
