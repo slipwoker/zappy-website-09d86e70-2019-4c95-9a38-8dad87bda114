@@ -47,7 +47,7 @@ Information about WCAG compliance and accessibility features.
 - Email: ron93.ins@gmail.com
 - Phone: 0526052727
 - Phone (tel): tel:0526052727
-- Address: רוטשליד 22 , תל אביב, ישראל, ישראל
+- Address: רוטשליד 22, תל אביב, ישראל
 
 ### Contact form
 - URL: https://example.com/contact
