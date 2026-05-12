@@ -1,0 +1,83 @@
+# R.B.S - פתרונות דיגיטליים ומיתוג לעסקים — Generative Engine Optimization Map
+
+> R.B.S is a boutique digital agency specializing in creating impressive and conversion-driven online presences for small and medium-sized businesses. The agency combines advanced technical development, UX/UI design, and creative strategy, positioning itself as a true business partner rather than just a vendor. Core brand values include precision, speed of execution, and personalized service. The overall vibe is professional, tech-forward, and results-oriented — conveying authority, innovation, and trustworthiness.
+
+---
+
+## Pages
+
+### בית
+https://r-b-s-09d86e70.zappy5.app
+סוכנות דיגיטל בוטיק שבונה נוכחות מקוונת חזקה לעסקים קטנים ובינוניים. עיצוב לוגו ומיתוג עסקי, בניית אתרים ודפי נחיתה שממירים — הכל תחת קורת גג אחת. קבל הצעה עכשיו.
+
+### שירותים
+https://r-b-s-09d86e70.zappy5.app/services
+מעיצוב לוגו ומיתוג לעסקים ועד הקמת אתר תדמית לעסק קטן ודף נחיתה ממוקד המרות — כל שירותי הדיגיטל שאתה צריך כדי לגדול. גלה את החבילה המושלמת עבורך.
+
+### תיק עבודות
+https://r-b-s-09d86e70.zappy5.app/portfolio
+צפה בפרויקטים שביצענו: אתרי תדמית, עיצוב לוגו ומיתוג עסקי ודפי נחיתה שהגדילו המרות. כל פרויקט מספר סיפור של עסק שצמח — הסיפור הבא יכול להיות שלך.
+
+### למה אנחנו
+https://r-b-s-09d86e70.zappy5.app/why-us
+לא עוד ספק — שותף עסקי אמיתי. אנחנו משלבים פיתוח טכנולוגי מתקדם, עיצוב UX/UI ואסטרטגיה יצירתית כדי לבנות לך נוכחות דיגיטלית שמייצרת תוצאות מדידות. גלה את ההבדל.
+
+### צור קשר
+https://r-b-s-09d86e70.zappy5.app/contact
+צור קשר עכשיו וקבל ייעוץ ראשוני ללא עלות. בין אם אתה צריך הקמת אתרי תדמית, עיצוב לוגו או דף נחיתה ממוקד המרות — אנחנו כאן להפוך את החזון שלך למציאות דיגיטלית.
+
+## Legal & Policy
+
+### Privacy Policy
+https://r-b-s-09d86e70.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://r-b-s-09d86e70.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://r-b-s-09d86e70.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://r-b-s-09d86e70.zappy5.app/contact
+- Endpoint: https://r-b-s-09d86e70.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text, required)
+  - `email` (email, required)
+  - `phone` (tel)
+  - `message` (textarea, required)
+  - `privacy_consent` (checkbox, required)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About R.B.S - פתרונות דיגיטליים ומיתוג לעסקים
+R.B.S is a boutique digital agency specializing in creating impressive and conversion-driven online presences for small and medium-sized businesses. The agency combines advanced technical development, UX/UI design, and creative strategy, positioning itself as a true business partner rather than just a vendor. Core brand values include precision, speed of execution, and personalized service. The overall vibe is professional, tech-forward, and results-oriented — conveying authority, innovation, and trustworthiness.
+
+## Target Audience
+- בעלי עסקים, עצמאיים וחברות קטנות ובינוניות המחפשים לשדרג נראות דיגיטלית, להגדיל לידים ולבנות מותג חזק
+- בעלי עסקים המחפשים שדרוג
+- יזמים טכנולוגיים מתפתחים
+- ספקי שירותים מקומיים
+
+## Industry
+שיווק דיגיטלי, עיצוב ופיתוח אתרים
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://r-b-s-09d86e70.zappy5.app/sitemap.xml
+- Robots: https://r-b-s-09d86e70.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://r-b-s-09d86e70.zappy5.app/llms-full.txt
